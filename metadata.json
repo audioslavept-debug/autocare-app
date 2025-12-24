@@ -1,0 +1,5 @@
+{
+  "name": "AutoCare Assistant",
+  "description": "A comprehensive vehicle maintenance tracking application that helps car owners manage service schedules, track mileage, and receive timely maintenance reminders.",
+  "requestFramePermissions": []
+}
